@@ -22,7 +22,7 @@ A planted error in the C modular-exponentiation routine made the verifier fail (
 ```
 cd study
 gcc -O2 -shared -fPIC -o ANTIGRAVITY_r07_shor_core.so ANTIGRAVITY_r07_shor_core.c -lm
-python3 verify_r07.py --root . --out VERIFY.json --skip-mtime        # needs numpy + scipy-free stdlib only otherwise
+python3 verify_r07.py --root . --out VERIFY.json --skip-mtime        # Python stdlib only (also replayed on a second machine)
 ```
 (`verify_r07.py` uses a 14-worker process pool; the replay takes a few seconds.)
 
