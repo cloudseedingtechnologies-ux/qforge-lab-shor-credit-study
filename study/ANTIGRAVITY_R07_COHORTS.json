@@ -1,0 +1,982 @@
+{
+  "FINITE_EXPERIMENT": true,
+  "QPU": false,
+  "calibration_N_list_sha256": "84cb5d7dd8fd43095c042a9ddbb7d551e118c42112fd364f08968c3fca3d6a6d",
+  "calibration_cohort": [
+    {
+      "N": 2448781,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1187,
+      "q": 2063,
+      "t": 44
+    },
+    {
+      "N": 3020461,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1439,
+      "q": 2099,
+      "t": 44
+    },
+    {
+      "N": 3087433,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1619,
+      "q": 1907,
+      "t": 44
+    },
+    {
+      "N": 3243421,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1319,
+      "q": 2459,
+      "t": 44
+    },
+    {
+      "N": 3538501,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1439,
+      "q": 2459,
+      "t": 44
+    },
+    {
+      "N": 2225449,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1433,
+      "q": 1553,
+      "t": 44
+    },
+    {
+      "N": 3331771,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1303,
+      "q": 2557,
+      "t": 44
+    },
+    {
+      "N": 3424247,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1483,
+      "q": 2309,
+      "t": 44
+    },
+    {
+      "N": 3567023,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1637,
+      "q": 2179,
+      "t": 44
+    },
+    {
+      "N": 3779833,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1637,
+      "q": 2309,
+      "t": 44
+    },
+    {
+      "N": 4279861,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2039,
+      "q": 2099,
+      "t": 46
+    },
+    {
+      "N": 4405981,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1487,
+      "q": 2963,
+      "t": 46
+    },
+    {
+      "N": 4894237,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1619,
+      "q": 3023,
+      "t": 46
+    },
+    {
+      "N": 5136253,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2099,
+      "q": 2447,
+      "t": 46
+    },
+    {
+      "N": 5773441,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1823,
+      "q": 3167,
+      "t": 46
+    },
+    {
+      "N": 4432237,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 1559,
+      "q": 2843,
+      "t": 46
+    },
+    {
+      "N": 5742661,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2089,
+      "q": 2749,
+      "t": 46
+    },
+    {
+      "N": 6396739,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2287,
+      "q": 2797,
+      "t": 46
+    },
+    {
+      "N": 7144847,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2549,
+      "q": 2803,
+      "t": 46
+    },
+    {
+      "N": 7626937,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2143,
+      "q": 3559,
+      "t": 46
+    },
+    {
+      "N": 12376621,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2579,
+      "q": 4799,
+      "t": 48
+    },
+    {
+      "N": 13257757,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2819,
+      "q": 4703,
+      "t": 48
+    },
+    {
+      "N": 15638461,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2903,
+      "q": 5387,
+      "t": 48
+    },
+    {
+      "N": 16222093,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 3467,
+      "q": 4679,
+      "t": 48
+    },
+    {
+      "N": 16584973,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 4007,
+      "q": 4139,
+      "t": 48
+    },
+    {
+      "N": 8548711,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2521,
+      "q": 3391,
+      "t": 48
+    },
+    {
+      "N": 9672989,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2741,
+      "q": 3529,
+      "t": 48
+    },
+    {
+      "N": 10050539,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2311,
+      "q": 4349,
+      "t": 48
+    },
+    {
+      "N": 11074337,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2707,
+      "q": 4091,
+      "t": 48
+    },
+    {
+      "N": 14599537,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3467,
+      "q": 4211,
+      "t": 48
+    }
+  ],
+  "card": "R07",
+  "clay_proof": 0,
+  "heldout_N_list_sha256": "e0fa69d5f27787af8901d9665eb0c7dcfe445cf28ca76a6d78a287f6a9d4f38f",
+  "heldout_cohort": [
+    {
+      "N": 2191597,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1439,
+      "q": 1523,
+      "t": 44
+    },
+    {
+      "N": 2338909,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1283,
+      "q": 1823,
+      "t": 44
+    },
+    {
+      "N": 2406049,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1187,
+      "q": 2027,
+      "t": 44
+    },
+    {
+      "N": 2465737,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1523,
+      "q": 1619,
+      "t": 44
+    },
+    {
+      "N": 2776429,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1523,
+      "q": 1823,
+      "t": 44
+    },
+    {
+      "N": 2835709,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1487,
+      "q": 1907,
+      "t": 44
+    },
+    {
+      "N": 2884549,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1307,
+      "q": 2207,
+      "t": 44
+    },
+    {
+      "N": 3087121,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1523,
+      "q": 2027,
+      "t": 44
+    },
+    {
+      "N": 3961693,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1619,
+      "q": 2447,
+      "t": 44
+    },
+    {
+      "N": 3981121,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "hard_safe_prime",
+      "p": 1619,
+      "q": 2459,
+      "t": 44
+    },
+    {
+      "N": 2255563,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1481,
+      "q": 1523,
+      "t": 44
+    },
+    {
+      "N": 2427671,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1483,
+      "q": 1637,
+      "t": 44
+    },
+    {
+      "N": 2556481,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1429,
+      "q": 1789,
+      "t": 44
+    },
+    {
+      "N": 3036071,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1489,
+      "q": 2039,
+      "t": 44
+    },
+    {
+      "N": 3411973,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1433,
+      "q": 2381,
+      "t": 44
+    },
+    {
+      "N": 3493157,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1867,
+      "q": 1871,
+      "t": 44
+    },
+    {
+      "N": 3525493,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1367,
+      "q": 2579,
+      "t": 44
+    },
+    {
+      "N": 3650627,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1801,
+      "q": 2027,
+      "t": 44
+    },
+    {
+      "N": 3665567,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1607,
+      "q": 2281,
+      "t": 44
+    },
+    {
+      "N": 4044611,
+      "Q": 17592186044416,
+      "bits": 22,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 1481,
+      "q": 2731,
+      "t": 44
+    },
+    {
+      "N": 4384717,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1523,
+      "q": 2879,
+      "t": 46
+    },
+    {
+      "N": 4701517,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1823,
+      "q": 2579,
+      "t": 46
+    },
+    {
+      "N": 4989433,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2039,
+      "q": 2447,
+      "t": 46
+    },
+    {
+      "N": 5127373,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1619,
+      "q": 3167,
+      "t": 46
+    },
+    {
+      "N": 5764861,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 1907,
+      "q": 3023,
+      "t": 46
+    },
+    {
+      "N": 6163897,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2039,
+      "q": 3023,
+      "t": 46
+    },
+    {
+      "N": 7374541,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2459,
+      "q": 2999,
+      "t": 46
+    },
+    {
+      "N": 7486837,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2579,
+      "q": 2903,
+      "t": 46
+    },
+    {
+      "N": 7660033,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2027,
+      "q": 3779,
+      "t": 46
+    },
+    {
+      "N": 7969369,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2063,
+      "q": 3863,
+      "t": 46
+    },
+    {
+      "N": 4477997,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 1601,
+      "q": 2797,
+      "t": 46
+    },
+    {
+      "N": 4746277,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2137,
+      "q": 2221,
+      "t": 46
+    },
+    {
+      "N": 5258587,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2063,
+      "q": 2549,
+      "t": 46
+    },
+    {
+      "N": 5351327,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 1877,
+      "q": 2851,
+      "t": 46
+    },
+    {
+      "N": 5465683,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 1699,
+      "q": 3217,
+      "t": 46
+    },
+    {
+      "N": 5798423,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2273,
+      "q": 2551,
+      "t": 46
+    },
+    {
+      "N": 5872171,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 1931,
+      "q": 3041,
+      "t": 46
+    },
+    {
+      "N": 6331673,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2339,
+      "q": 2707,
+      "t": 46
+    },
+    {
+      "N": 7646693,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2083,
+      "q": 3671,
+      "t": 46
+    },
+    {
+      "N": 8030501,
+      "Q": 70368744177664,
+      "bits": 23,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2753,
+      "q": 2917,
+      "t": 46
+    },
+    {
+      "N": 11363413,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2879,
+      "q": 3947,
+      "t": 48
+    },
+    {
+      "N": 12310693,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 3119,
+      "q": 3947,
+      "t": 48
+    },
+    {
+      "N": 12330757,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2879,
+      "q": 4283,
+      "t": 48
+    },
+    {
+      "N": 12834421,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 3203,
+      "q": 4007,
+      "t": 48
+    },
+    {
+      "N": 13472761,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2963,
+      "q": 4547,
+      "t": 48
+    },
+    {
+      "N": 14356213,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2999,
+      "q": 4787,
+      "t": 48
+    },
+    {
+      "N": 14374081,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2819,
+      "q": 5099,
+      "t": 48
+    },
+    {
+      "N": 15142453,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 3779,
+      "q": 4007,
+      "t": 48
+    },
+    {
+      "N": 15219781,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 2819,
+      "q": 5399,
+      "t": 48
+    },
+    {
+      "N": 15641281,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "hard_safe_prime",
+      "p": 3779,
+      "q": 4139,
+      "t": 48
+    },
+    {
+      "N": 9405757,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2371,
+      "q": 3967,
+      "t": 48
+    },
+    {
+      "N": 10540393,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3049,
+      "q": 3457,
+      "t": 48
+    },
+    {
+      "N": 10579069,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2683,
+      "q": 3943,
+      "t": 48
+    },
+    {
+      "N": 10930141,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2939,
+      "q": 3719,
+      "t": 48
+    },
+    {
+      "N": 12123443,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2741,
+      "q": 4423,
+      "t": 48
+    },
+    {
+      "N": 12326647,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3061,
+      "q": 4027,
+      "t": 48
+    },
+    {
+      "N": 12382999,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 2633,
+      "q": 4703,
+      "t": 48
+    },
+    {
+      "N": 15250393,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3089,
+      "q": 4937,
+      "t": 48
+    },
+    {
+      "N": 15495839,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3529,
+      "q": 4391,
+      "t": 48
+    },
+    {
+      "N": 16694393,
+      "Q": 281474976710656,
+      "bits": 24,
+      "in_strict_2p22_2p24": true,
+      "kind": "random_balanced",
+      "p": 3691,
+      "q": 4523,
+      "t": 48
+    }
+  ],
+  "n_calibration": 30,
+  "n_heldout": 60,
+  "n_heldout_strict_2p22_2p24": 40,
+  "seeds": {
+    "calibration": 2026112810,
+    "heldout": 2026112899,
+    "spotcheck": 2026112801
+  },
+  "spotcheck_small_N": [
+    {
+      "N": 589,
+      "Q": 1048576,
+      "bits": 10,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 19,
+      "q": 31,
+      "t": 20
+    },
+    {
+      "N": 943,
+      "Q": 1048576,
+      "bits": 10,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 23,
+      "q": 41,
+      "t": 20
+    },
+    {
+      "N": 1189,
+      "Q": 4194304,
+      "bits": 11,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 29,
+      "q": 41,
+      "t": 22
+    },
+    {
+      "N": 1829,
+      "Q": 4194304,
+      "bits": 11,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 31,
+      "q": 59,
+      "t": 22
+    },
+    {
+      "N": 3569,
+      "Q": 16777216,
+      "bits": 12,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 43,
+      "q": 83,
+      "t": 24
+    },
+    {
+      "N": 3599,
+      "Q": 16777216,
+      "bits": 12,
+      "in_strict_2p22_2p24": false,
+      "kind": "random_balanced",
+      "p": 59,
+      "q": 61,
+      "t": 24
+    }
+  ]
+}

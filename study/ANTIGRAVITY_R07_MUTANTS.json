@@ -1,0 +1,59 @@
+{
+  "QPU": false,
+  "all_killed_both_modes": true,
+  "card": "R07",
+  "clay_proof": 0,
+  "killed_normal": 6,
+  "killed_opt_O": 6,
+  "mutants": [
+    {
+      "killed_both": true,
+      "mutant": "M1_prereg_mtime_after_results",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    },
+    {
+      "killed_both": true,
+      "mutant": "M2_overlap_calib_and_heldout_with_rehash",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    },
+    {
+      "killed_both": true,
+      "mutant": "M3_inflate_credit_strict_ignoring_pollard_rho",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    },
+    {
+      "killed_both": true,
+      "mutant": "M4_tamper_V7_frozen_p_quant_caught_by_live_replay",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    },
+    {
+      "killed_both": true,
+      "mutant": "M5_flip_verdict_flag_T3_false",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    },
+    {
+      "killed_both": true,
+      "mutant": "M6_swap_safe_prime_for_non_safe_prime_in_heldout",
+      "normal_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "normal_rc": 1,
+      "opt_O_msg": "Traceback (most recent call last):\n  File \"<study>/verify_r07.py\", line 241, in <module>\n    main()\n    ~~~~^^\n  File \"<path>",
+      "opt_O_rc": 1
+    }
+  ],
+  "total_mutants": 6
+}

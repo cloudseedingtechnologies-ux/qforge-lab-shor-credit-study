@@ -1,0 +1,21 @@
+{
+  "FINITE_EXPERIMENT": true,
+  "QPU": false,
+  "card": "R07",
+  "clay_proof": 0,
+  "cohort_sha256": "eff2f45cf5bc53e2e443ebfae7412c2e861c698ac15b4c0b1d4486817800b901",
+  "max_live_replay_abs_diff": 0.0,
+  "n_calibration_checked": 30,
+  "n_heldout_replayed": 60,
+  "n_heldout_strict_2p22_2p24": 40,
+  "prereg_sha256": "28bfb6f65c61114fe75c5752df9a4b9dbfdb5132214cdc9f3424cb32ca8b297d",
+  "results_sha256": "16e38ffecd561ffe3fba98a200a107e4ba8f986ff43a37f915fcfaf7ffcfa519",
+  "spotcheck_max_abs_sum_P_minus_1": 1.467714838554457e-13,
+  "verdict": "PASS",
+  "verdict_flags": {
+    "T1_qpe_credit_beyond_uniform_and_pollard_p1_strict_2p22_2p24": true,
+    "T2_V7_frozen_transferable_gain_over_V3a_strict_2p22_2p24": true,
+    "T3_end_to_end_credit_beyond_pollard_rho_strict_2p22_2p24": true,
+    "verdict": "PASS_QPE_AND_STRICT_CLASSICAL_CREDIT"
+  }
+}
