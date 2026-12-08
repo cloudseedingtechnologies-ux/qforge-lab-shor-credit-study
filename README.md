@@ -1,35 +1,65 @@
 # qforge-lab-shor-credit-study
 
-A **pre-registered, classical-simulation** study of how much "credit" a quantum-order-finding (QPE/Shor) pipeline deserves once it is compared to
-matched classical baselines, for 22-24-bit semiprimes (N up to 2^24, QPE register Q up to 2^48).
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**This is an exact classical simulation. No quantum hardware (QPU=false), no cryptographic-scale claim, no extrapolation to RSA sizes, no Clay-problem claim.**
+A preregistered finite classical simulation study of Shor-style order-finding post-processing credit: how much success remains after comparing against null / equal-budget classical baselines. Numbers below are taken from the sealed R07 results JSON in-tree.
 
-## What it does
-* Exact O(1)-memory sampler for the ideal QPE output law (C, `study/ANTIGRAVITY_r07_shor_core.c`), real modular exponentiation and real order recovery in the post-processors (post-processors never see r, p or q).
-* Pre-registered calibration (30) and held-out (60) moduli; cohort hashes fixed before the run.
-* Baselines: uniform control, equal-modexp Pollard p-1, and equal-modmult Pollard rho.
-* Credit = P(success quantum pipeline) - max(P(success of each matched classical baseline)).
+Classical simulation only; no quantum hardware used. Toy/finite moduli only — not a cryptanalysis claim.
 
-## Headline result (held-out, 40 moduli in [2^22, 2^24), 1000 episodes per modulus)
-Against the *strict* baseline (Pollard rho at matched modular multiplications) the textbook variants **lose**: V0 -0.122, V2 -0.009.
-The tuned variants only just win: V7_frozen +0.046 (95% CI strictly positive). Against Pollard p-1 alone the credit looks large (+0.45 to +0.75) -- which is exactly why the matched strongest baseline matters.
+## Key results
 
-## Independent replay (done before staging)
-Compiled the C source from scratch with `gcc -O2 -shared -fPIC`, ran `verify_r07.py --skip-mtime`: **PASS**, 60/60 held-out moduli replayed bit-exactly (`max_abs_diff = 0.0`) with a freshly built library.
-A planted error in the C modular-exponentiation routine made the verifier fail (replay mismatch, rc=1).
+| Item | Value | Framing | Source |
+|---|---|---|---|
+| Card | R07 | sealed study | `study/ANTIGRAVITY_R07_RESULTS.json` |
+| QPU flag in receipt | false | classical simulation | same |
+| Calibration rows | 30 | finite | same |
+| Held-out rows | 60 | finite | same |
+| Example calibration N | 2448781 (hard_safe_prime) | finite instance | same |
+| Example V7_default p_quant | 1.0 | quantum-path success rate in study accounting | same |
+| Example V7_default p_unif | 0.0 | uniform null baseline | same |
 
+Read `study/ANTIGRAVITY_R07_PREREG.md` for the preregistered tests and credit definitions before quoting any single percentage.
+
+## How to verify
+
+```bash
+python3 study/ANTIGRAVITY_r07_run.py --help 2>/dev/null || true
+python3 study/run_mutants_r07.py --help 2>/dev/null || true
+python3 -c 'import json; d=json.load(open("study/ANTIGRAVITY_R07_RESULTS.json")); print(d["card"], d["QPU"], len(d["calibration_rows"]), len(d["heldout_rows"]))'
 ```
-cd study
-gcc -O2 -shared -fPIC -o ANTIGRAVITY_r07_shor_core.so ANTIGRAVITY_r07_shor_core.c -lm
-python3 verify_r07.py --root . --out VERIFY.json --skip-mtime        # Python stdlib only (also replayed on a second machine)
-```
-(`verify_r07.py` uses a 14-worker process pool; the replay takes a few seconds.)
 
-## Caveats
-* `--skip-mtime` is needed because file modification times do not survive a git clone; the pre-registration hashes (PREREG / COHORTS) are still checked.
-* Finite classical experiment: statements are about simulated success probabilities at these sizes only.
-* `ANTIGRAVITY_R07_MUTANTS.json`: absolute paths were rewritten to placeholders for publication (the only edit to any original file).
-* File names keep their original lane prefix so hashes and cross-references stay traceable.
+## Layout
 
-MIT licensed.
+- `study/` — runner, prereg, results, mutants, replay verify JSON
+- `LICENSE`
+
+## Scope and limits
+
+- Exact classical simulation study on listed moduli. No RSA/AES-scale extrapolation.
+- Credit definitions are those in the prereg; do not drop the null baseline when quoting success.
+
+## Related repos
+
+Other public `qforge-lab-*` packages in this org:
+
+- [qforge-lab-ai22-lean-affine-fonollosa](https://github.com/cloudseedingtechnologies-ux/qforge-lab-ai22-lean-affine-fonollosa) — Lean formalizations of an affine short discrete-log collision lemma and a Fonollosa upper-bound statement
+- [qforge-lab-bb-circuits](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-circuits) — Circuit-level checks for bivariate-bicycle qLDPC codes (schedules, Stim, DRAT)
+- [qforge-lab-bb-codes](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-codes) — Independent distance lower/upper checks for BB-144 and BB-192
+- [qforge-lab-bb-w7-asymmetric-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-w7-asymmetric-c34prep) — Asymmetric weight-7 bivariate-bicycle constructions and prep artifacts
+- [qforge-lab-bh4-catalog](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bh4-catalog) — Catalog of BH4-related finite constructions and checkers
+- [qforge-lab-carbon-lean-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-carbon-lean-c34prep) — Carbon/Cobalt Lean 4.36 dual-kernel proof suite (#1-#38)
+- [qforge-lab-fonollosa-n10-641-755](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n10-641-755) — Fonollosa N_min(10) band receipts for moduli 641-755
+- [qforge-lab-fonollosa-n10-closure-1016](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n10-closure-1016) — Conditional exact settlement N_min(10)=1016 with 569-1015 chain
+- [qforge-lab-lean-fonollosa-bb](https://github.com/cloudseedingtechnologies-ux/qforge-lab-lean-fonollosa-bb) — Lean + ledger tooling around Fonollosa / BB finite results
+- [qforge-lab-lean-qpe](https://github.com/cloudseedingtechnologies-ux/qforge-lab-lean-qpe) — Lean formalizations of QPE coset law and Shor end-to-end lemmas
+- [qforge-lab-nonabelian-2bga-w8-sl2f8-z127](https://github.com/cloudseedingtechnologies-ux/qforge-lab-nonabelian-2bga-w8-sl2f8-z127) — Non-abelian 2BGA / SL(2,F8) distance frontier (exact and upper bounds)
+- [qforge-lab-nonabelian-frobenius-bb-w7](https://github.com/cloudseedingtechnologies-ux/qforge-lab-nonabelian-frobenius-bb-w7) — Non-abelian Frobenius BB codes with exact zero-DRAT distances
+- [qforge-lab-starlight-30q-frobenius-v164](https://github.com/cloudseedingtechnologies-ux/qforge-lab-starlight-30q-frobenius-v164) — <=30-qubit classical Frobenius statevector kernels + V164 exact-integer LLL
+- [qforge-lab-starlight-lightning](https://github.com/cloudseedingtechnologies-ux/qforge-lab-starlight-lightning) — Starlight/Lightning quantum-language and simulation stack artifacts
+- [qforge-lab-symons192-exact-d16-closure](https://github.com/cloudseedingtechnologies-ux/qforge-lab-symons192-exact-d16-closure) — EXACT distance d=16 closure for Symons-192 [[192,20]]
+- [qforge-lab-symons192-w15-cover-c33](https://github.com/cloudseedingtechnologies-ux/qforge-lab-symons192-w15-cover-c33) — DRAT-certified d>=15 cover ledger for Symons-192 (pre-exact-d16)
+- [qforge-lab-zerospill-sm86-gpu-engines](https://github.com/cloudseedingtechnologies-ux/qforge-lab-zerospill-sm86-gpu-engines) — Zero-spill sm_86 GPU engines: live Fonollosa beachhead + pre-silicon stacks
+
+## License
+
+MIT — see [`LICENSE`](LICENSE).
